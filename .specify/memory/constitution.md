@@ -1,55 +1,75 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+Version change: 0.1.0 -> 0.0.1
+Modified principles: All principles are new based on project requirements.
+Added sections: Core Principles, Project Scope & Technical Stack, Optional Enhancements, Governance.
+Removed sections: None (template placeholders replaced).
+Templates requiring updates:
+- .specify/templates/plan-template.md: ⚠ pending review
+- .specify/templates/spec-template.md: ⚠ pending review
+- .specify/templates/tasks-template.md: ⚠ pending review
+- .specify/templates/commands/*.md: ⚠ pending review
+- README.md: ⚠ pending review
+Follow-up TODOs: None
+-->
+# Docusaurus Book with Embedded RAG Chatbot Project Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Spec-Driven & AI-Assisted Development
+All development will adhere to Spec-Kit Plus methodologies and leverage Claude Code for guidance and task execution, ensuring a structured and efficient development process.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Integrated RAG Chatbot
+The Docusaurus book will feature a fully integrated RAG chatbot capable of answering questions based on the book's content, with a specialized mode for user-selected text, enhancing the interactive learning experience.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Scalable & Robust Backend
+The backend will be built with FastAPI, utilizing Qdrant Cloud for efficient vector search and Neon Postgres for reliable relational data management, ensuring a scalable and robust data infrastructure.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Seamless Frontend Experience
+The chatbot will be seamlessly embedded within the Docusaurus environment using ChatKit/OpenAI Agents, providing an intuitive and user-friendly interface for content interaction.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Efficient Content Ingestion
+Markdown content will be efficiently parsed, chunked, embedded, and stored in Qdrant and Neon, facilitating accurate and fast retrieval for the RAG system to deliver relevant answers.
 
-### [PRINCIPLE_6_NAME]
+## Project Scope & Technical Stack
 
+### In Scope
+- Docusaurus book generation and deployment on GitHub Pages.
+- Backend development using FastAPI, Qdrant Cloud, and Neon Postgres.
+- Frontend integration with ChatKit/OpenAI Agents embedded in the Docusaurus book.
+- Ingestion pipeline for parsing markdown, chunking, embedding, and storing data in Qdrant and Neon.
+- Implementation of a selection-aware endpoint that restricts retrieval to user-selected text.
+- Development of a visible chat widget within the Docusaurus book.
 
-[PRINCIPLE__DESCRIPTION]
+### Out of Scope
+- Explicitly excluded items are not defined at this stage. Any features not listed in "In Scope" or "Optional Enhancements" are considered out of scope.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+### Technical Stack
+- **Docusaurus Book:**
+    - Platform: Docusaurus
+    - Deployment: GitHub Pages
+- **RAG Chatbot Backend:**
+    - Framework: FastAPI
+    - Vector Database: Qdrant Cloud
+    - Relational Database: Neon Postgres
+- **RAG Chatbot Frontend:**
+    - SDKs: ChatKit/OpenAI Agents
+    - Integration: Embedded within Docusaurus book
+- **Content Ingestion:**
+    - Process: Parse markdown -> chunk -> embed -> store in Qdrant + Neon
+    - Special Feature: Selection-aware endpoint for retrieval restriction
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+## Optional Enhancements
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+- **Advanced Agent Integration:** Claude Code Subagents / Skills
+- **User Management & Personalization:**
+    - Authentication: Better-Auth signup/signin
+    - User Profiling: Collect user software/hardware background questions
+    - Content Personalization: Chapter personalization button
+- **Multilingual Support:** Urdu translation button
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution defines the foundational principles and technical direction for the Docusaurus Book with Embedded RAG Chatbot project. Any amendments to this document require team consensus and must be formally documented, including rationale and impact assessment.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 0.0.1 | **Ratified**: 2025-11-28 | **Last Amended**: 2025-11-28
